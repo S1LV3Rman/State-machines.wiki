@@ -1,4 +1,4 @@
-Сообщение от Позднякова
+Сообщение от Позднякова:
 
 [Лекции М. В. Волкова. Синхронизируемые автоматы. (для 4 человек)](https://compsciclub.ru/courses/synchronizingautomata/2010-autumn/classes/)
 
