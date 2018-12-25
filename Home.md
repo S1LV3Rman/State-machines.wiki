@@ -4,5 +4,4 @@
 
 ### В лекциях рассказано о множестве вычислительных экспериментов, которые предлагается повторить, а может быть и развить.
 
-[Таблица альтернативного экзамена]
-(https://docs.google.com/document/d/1-tAZVTBQX9C5YU44xJgOl05WCihcdgOq6fFYRw1rWqk/edit?ts=5c21f96c)
+[Таблица альтернативного экзамена](https://docs.google.com/document/d/1-tAZVTBQX9C5YU44xJgOl05WCihcdgOq6fFYRw1rWqk/edit?ts=5c21f96c)
